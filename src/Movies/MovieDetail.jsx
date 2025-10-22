@@ -1,6 +1,6 @@
 import React from "react";
 import { useParams, Link } from "react-router-dom";
-import movies from "../Movies/MovieData"; // ✅ import the same data
+import movies from "../Movies/MovieData";
 import "./MovieDetail.css";
 import Button from "../Components/Button"
 

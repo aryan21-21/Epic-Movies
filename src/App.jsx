@@ -23,6 +23,7 @@ import Group from "./Navigate/Group";
 import Download from "./Navigate/Download";
 import Request from "./Navigate/Request";
 import Disclaimer  from "./Navigate/Disclaimer";
+import Contectus from "./Navigate/Contectus"
 
 // Genres
 import Action from './Genral/Action';
@@ -54,6 +55,7 @@ function App() {
         {/* All other pages wrapped with Header + Footer */}
         <Route element={<Layout />}>
           <Route path="home" element={<Home />} />
+          <Route path='Contectus' element={<Contectus/>}/>
           <Route path="bollywood" element={<Bollywood />} />
           <Route path="hollywood" element={<Hollywood />} />
           <Route path="hindidubbed" element={<HindiDubbed />} />

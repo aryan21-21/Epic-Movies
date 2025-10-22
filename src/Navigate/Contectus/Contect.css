@@ -1,0 +1,28 @@
+h1{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px; 
+}
+
+h1:hover{
+    cursor: pointer;
+    text-decoration: underline;
+    color: yellow;
+}
+
+.contanier{
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.insta{
+  font-size: larger;
+  margin-right: 15px;
+}
+
+a:hover{
+  cursor: pointer;
+}

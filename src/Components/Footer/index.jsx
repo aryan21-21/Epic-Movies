@@ -13,6 +13,7 @@ function Footer() {
         <a href="/Download">How To Download?</a>
         <a href="/Group">Join Our Group!</a>
         <a href="/Request">Movie Request Page</a>
+        <a href="/ContectUs">ContectUs</a>
       </div>
     </footer>
   ) 

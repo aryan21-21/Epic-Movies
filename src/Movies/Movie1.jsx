@@ -7,7 +7,8 @@ const Home = () => {
   return (
     <div className="movie-container">
       <div className="movie-grid">
-        {movies.map((movie) => (
+        {
+          movies.map((movie) => (
           <MovieCard
             key={movie.id}
             id={movie.id}

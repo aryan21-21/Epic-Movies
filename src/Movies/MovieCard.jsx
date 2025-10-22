@@ -6,12 +6,9 @@ const MovieCard = ({ id, poster, title, description }) => {
   return (
     <Link to={`/movie/${id}`}>
       <div className="movie-card">
-        {/* Movie Poster */}
         <img src={poster} alt={title} />
-
-        {/* Info Section */}
         <div className="movie-info-card">
-          <h3>{title}</h3>
+          <span>{title}</span>
           <p>{description}</p>
         </div>
       </div>
